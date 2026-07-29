@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>BlogForge AI — Multi-Agent Blog System</title>
+  <meta name="description" content="7 AI agents that plan, write, check, SEO-optimize and illustrate your blog post."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-icon">🤖</span>
+      <span class="logo-text">BlogForge <span class="badge-ai">AI</span></span>
+    </div>
+    <nav class="nav">
+      <a href="#generate" class="nav-link">Generate</a>
+      <a href="#history" class="nav-link">History</a>
+      <a href="/docs" target="_blank" class="nav-link">API ↗</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div>
+  <div class="hero-content">
+    <p class="eyebrow">✦ Powered by Google Gemini &amp; ADK</p>
+    <h1>7 AI Agents.<br/>One Perfect Blog.</h1>
+    <p class="subtitle">From topic to publication-ready post — with research, quality checks, SEO &amp; image suggestions.</p>
+    <div class="pills">
+      <span class="pill">🔍 Research</span>
+      <span class="pill">📋 Planner</span>
+      <span class="pill">✍️ Writer</span>
+      <span class="pill">✅ Checkers</span>
+      <span class="pill">🔎 SEO</span>
+      <span class="pill">🖼️ Images</span>
+    </div>
+  </div>
+</section>
+
+<main class="main" id="generate">
+
+  <!-- Generate Form -->
+  <div class="card">
+    <h2 class="card-title">Generate Blog Post</h2>
+    <form id="form">
+      <div class="fg">
+        <label for="topic">Topic <span style="color:#f72585">*</span></label>
+        <input id="topic" type="text" class="inp" placeholder="e.g. How AI is transforming healthcare in 2025" required minlength="5"/>
+      </div>
+      <div class="row">
+        <div class="fg">
+          <label for="audience">Audience</label>
+          <input id="audience" type="text" class="inp" placeholder="e.g. startup founders, students"/>
+        </div>
+        <div class="fg">
+          <label for="tone">Tone</label>
+          <select id="tone" class="inp">
+            <option value="conversational">Conversational</option>
+            <option value="professional">Professional</option>
+            <option value="academic">Academic</option>
+            <option value="casual">Casual</option>
+            <option value="authoritative">Authoritative</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="fmt">Export Format</label>
+          <select id="fmt" class="inp">
+            <option value="markdown">Markdown</option>
+            <option value="html">HTML</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="btn-primary" id="submitBtn">
+        <span id="btnText">🚀 Generate Blog</span>
+        <span id="btnLoad" class="hidden">⏳ Running Agents…</span>
+      </button>
+    </form>
+  </div>
+
+  <!-- Progress -->
+  <div class="card hidden" id="progressCard">
+    <h2 class="card-title">Agent Pipeline</h2>
+    <div id="pipeline"></div>
+    <div class="bar-wrap"><div class="bar" id="bar" style="width:0%"></div></div>
+    <p class="bar-label" id="barLabel">Initializing…</p>
+  </div>
+
+  <!-- Result -->
+  <div class="card hidden" id="resultCard">
+    <div class="result-hdr">
+      <h2 class="card-title">✅ Blog Generated!</h2>
+      <div id="exportBtns"></div>
+    </div>
+    <div class="tabs">
+      <button class="tab active" data-tab="blog">📄 Blog</button>
+      <button class="tab" data-tab="seo">🔎 SEO</button>
+      <button class="tab" data-tab="images">🖼️ Images</button>
+      <button class="tab" data-tab="log">🤖 Agent Log</button>
+    </div>
+    <div class="tab-content active" id="tab-blog"><div class="blog-view" id="blogView"></div></div>
+    <div class="tab-content" id="tab-seo"><pre class="json-view" id="seoView"></pre></div>
+    <div class="tab-content" id="tab-images"><div id="imgView"></div></div>
+    <div class="tab-content" id="tab-log"><div id="logView"></div></div>
+  </div>
+
+  <!-- History -->
+  <div class="card" id="history">
+    <h2 class="card-title">📚 History</h2>
+    <div id="historyList"><p class="empty">No blogs yet — generate your first one above!</p></div>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>Enhanced Multi-Agent Blog System · <strong>Google ADK + Gemini</strong> · 
+  Inspired by <a href="https://www.youtube.com/watch?v=98UnaT2pki4" target="_blank">jaiswaladi246</a></p>
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+# Python & Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables & Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# ADK Local Storage & Databases
+.adk/
+*.db
+*.sqlite
+
+# Project Outputs Root Directory
+outputs/
+
+# Ignore all artifacts EXCEPT generated_output folder & contents
+artifacts/*
+!artifacts/generated_output/
+!artifacts/generated_output/**
+
+# Ignore Artifact Generating & Helper Scripts
+create_workflow_gif.py
+update_artifacts_from_session.py
+embed_images_in_blog.py
+test_workflow_offline.py
+
+# IDE & OS Files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/

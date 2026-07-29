@@ -1,0 +1,58 @@
+{
+  "hero_image": {
+    "placement": "Top of the blog post, right under the main H1 title",
+    "image_type": "Abstract cloud network matrix",
+    "description": "Dark-mode conceptual visual showing golden and neon blue nodes of light representing AI agents collaborating.",
+    "alt_text": "Futuristic digital network nodes representing collaborative AI agents in cloud infrastructure.",
+    "unsplash_query": "futuristic cloud network abstract"
+  },
+  "social_share_image": {
+    "placement": "Metadata card display for LinkedIn, Twitter, and other social platforms",
+    "image_type": "Neural network and glowing code paths",
+    "description": "A high-impact graphical rendering of glowing network paths and node systems optimized for high CTR.",
+    "alt_text": "Abstract digital glowing neural network representing autonomous software delivery pipelines.",
+    "unsplash_query": "neural network cyber glow"
+  },
+  "h2_sections": [
+    {
+      "h2_title": "Section 1: The Evolution of DevOps—From Static YAML to Agentic Workflows",
+      "placement": "Immediately following the main Section 1 heading",
+      "image_type": "Binary code and flow representation",
+      "description": "Elegant transition visual illustrating raw, dark matrix-style code morphing into clean, modular AI flows.",
+      "alt_text": "Seamless matrix code transitioning into stylized, glowing futuristic flowcharts.",
+      "unsplash_query": "abstract data flow code"
+    },
+    {
+      "h2_title": "Section 2: The Core Telemetry—AIOps and the Shift to Predictive Observability",
+      "placement": "Directly before Subheading 2.2",
+      "image_type": "Modern analytical dashboard",
+      "description": "A dark, modern telemetry dashboard layout showcasing statistical curves, prediction lanes, and gold status alerts.",
+      "alt_text": "Futuristic dark mode server room dashboard displaying predictive analytics graphs and charts.",
+      "unsplash_query": "server room dashboard telemetry"
+    },
+    {
+      "h2_title": "Section 3: The Architectural Blueprint—Autonomous CI/CD Pipelines in Action",
+      "placement": "Directly below Section 3 heading",
+      "image_type": "Complex architectural blueprint schema",
+      "description": "Clean, schematic blueprint displaying cloud systems, integration pipelines, and modular network nodes.",
+      "alt_text": "Technical network architecture blueprint showing complex server infrastructure and pipeline integration nodes.",
+      "unsplash_query": "technical network architecture blueprint"
+    },
+    {
+      "h2_title": "Section 4: The Self-Healing Cloud—Merging Telemetry with Generative Remediation",
+      "placement": "Below Subheading 4.2",
+      "image_type": "Abstract restoration concept",
+      "description": "A dark aesthetic featuring neon network routes fusing and repairing broken technical interfaces.",
+      "alt_text": "Abstract digital art of glowing neon lines repairing a cracked cybernetic sphere in deep space.",
+      "unsplash_query": "self healing repair cyber glow"
+    },
+    {
+      "h2_title": "Section 5: The Career Paradigm Shift—From Script Writer to Agent Orchestrator",
+      "placement": "Directly below Section 5 heading",
+      "image_type": "Tech leader interaction photo",
+      "description": "Engineer reviewing architectural projections, highlighting modern systems engineering control panels.",
+      "alt_text": "Platform engineer looking at a futuristic, transparent holographic system interface.",
+      "unsplash_query": "hologram interface tech engineer"
+    }
+  ]
+}

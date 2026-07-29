@@ -1,0 +1,21 @@
+{
+  "meta_title": "Autonomous DevOps with AIOps and AI Agents",
+  "meta_description": "Discover how combining AIOps telemetry with GenAI agents shifts DevOps from manual YAML scripts to autonomous, self-healing CI/CD pipelines.",
+  "slug": "autonomous-devops-aiops-ai-agents",
+  "primary_keyword": "Autonomous DevOps with AIOps and AI Agents",
+  "secondary_keywords": [
+    "Autonomous CI/CD pipelines",
+    "Self-healing infrastructure",
+    "Multi-agent orchestration",
+    "AIOps incident response"
+  ],
+  "tags": [
+    "DevOps",
+    "AIOps",
+    "AI Agents",
+    "CI/CD Automation",
+    "Self-Healing Infrastructure",
+    "Platform Engineering",
+    "DevSecOps"
+  ]
+}

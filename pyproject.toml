@@ -1,0 +1,17 @@
+[project]
+name = "enhanced-multi-agent-blog"
+version = "1.0.0"
+description = "Enhanced Multi-Agent AI Blog Writing System with 7 AI Agents"
+requires-python = ">=3.10"
+dependencies = [
+    "google-adk>=1.0.0",
+    "google-generativeai>=0.8.0",
+    "python-dotenv>=1.0.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "jinja2>=3.1.0",
+    "markdown>=3.7",
+    "aiofiles>=24.1.0",
+    "pydantic>=2.9.0",
+    "httpx>=0.27.0",
+]
